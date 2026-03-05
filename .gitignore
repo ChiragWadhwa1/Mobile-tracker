@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.dev
+.env.prod
+*.log
+bot.log
+tracker_data.json
